@@ -1,0 +1,8 @@
+name: astrbot_plugin_anysearch_smart
+display_name: Anysearch智能搜索
+short_desc: 基于 Anysearch 的实时联网搜索工具，支持通用搜索、垂直领域检索、批量查询与网页正文提取。
+desc: 为 AstrBot 提供每日 1000次 的免费实时联网检索能力。支持通用网页搜索、垂直领域检索、批量查询与公开网页 Markdown 正文提取，并支持专用联网模型总结，避免无关搜索结果挤占对话上下文。
+help: 使用 /anysearch 关键词 进行实时搜索；/anysearch extract URL 提取网页正文；/anysearch batch 关键词1,关键词2 批量搜索；/anysearch domains 领域1,领域2 查看垂直领域。也可以让 LLM 自动调用 anysearch_search 等工具；开启“使用联网模型总结”后，LLM 与指令均由 anysearch_research 调用联网模型检索并总结后返回。
+version: v1.0.0
+author: 往昔的涟漪
+astrbot_version: ">=4.16"
